@@ -1,0 +1,115 @@
+.page-wrapper {
+  padding-left: 100px; /* desloca todo o conteúdo para a direita */
+}
+
+.top-bar {
+  width: 1280px;      /* largura exata */
+  height: 32px;       /* altura exata */
+  background-color: #ffffff; /* cor branca */
+}
+
+.header {
+  width: 1280px;        /* largura fixa */
+  height: 72px;        /* altura fixa */
+  display: flex;
+  align-items: center;  /* centraliza verticalmente o conteúdo */
+  padding-left: 20px;   /* espaço entre a borda e a imagem */
+  background-color: #fff;
+}
+
+.search-label {
+  position: absolute;   /* posição relativa ao header */
+  top: 80px;            /* distância do topo do header */
+  left: 375px;          /* distância da esquerda */
+  width: 630px;         /* largura do input */
+  height: 48px;         /* altura do input */
+}
+
+.search-label input {
+  width: 100%;
+  height: 100%;
+  padding: 0 40px 0 15px;   /* padding-right: 40px para o ícone, padding-left: 15px */
+  border-radius: 10px;      /* raio do input */
+  border: 1px solid #ccc;
+  background-color: #F6F5F2; 
+  font-size: 16px;
+  outline: none;
+
+  &:focus {
+    border-color: #007bff;
+  }
+}
+
+.search-icon {
+  position: absolute;
+  right: 10px;            /* distância da borda direita do input */
+  top: 50%;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  pointer-events: none;   /* permite clicar no input mesmo com ícone sobreposto */
+}
+.side-block {
+  position: absolute;
+  top: 82px;        /* conforme especificação */
+  left: 1064px;     /* distância da esquerda do header */
+  width: 216px;     /* largura do bloco */
+  height: 32px;     /* altura do bloco */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+  gap: 32px;        /* espaço interno/entre elementos, se houver mais de um item */
+  font-size: 14px;
+//   color: #000;   
+}
+.top-bar {
+  width: 1280px;      
+  height: 32px;  
+  background-color: #ffffff; 
+  display: flex;              
+  align-items: center;        /* centraliza verticalmente */
+  justify-content: center;    /* centraliza horizontalmente */
+  gap: 70px;                  /* espaçamento entre as imagens */
+  box-sizing: border-box;
+}
+
+.top-bar-img {
+    margin-top: -35px;
+}
+.categories {
+  position: absolute;
+  display: flex;
+  gap: 60px;            /* espaço entre categorias */
+  font-family: 'Poppins', sans-serif; /* fonte Poppins */
+  font-weight: 600;      /* peso 600 */
+  font-size: 12px;       /* tamanho da fonte */
+  line-height: 100%;     /* altura da linha */
+  letter-spacing: 0%;    /* espaçamento entre letras */
+  text-transform: uppercase; /* letras maiúsculas */
+  text-align: center;    /* alinhamento horizontal */
+  color: #9F9F9F;       /* cor da fonte */
+}
+
+.special-category {
+  color: #3019B2;  /* cor roxa para Ofertas do dia */
+  font-weight: bolder;
+}
+
+.category-with-icon {
+  display: flex;
+  margin-top: -4px;
+  align-items: center;
+  gap: 5px;            /* espaço entre o ícone e o texto */
+}
+
+hr {
+  width: 1280px;          /* largura da linha */
+  height: 0px;            /* altura 0, só borda será visível */
+  border: none;           /* remove borda padrão */
+  border-top: 1px solid #F0F0F0; /* linha de 1px */
+  margin-left: auto;
+  margin-right: auto;     /* centraliza horizontalmente */
+  margin-bottom: 10px;
+  color: #F0F0F0;
+}

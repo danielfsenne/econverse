@@ -1,0 +1,7 @@
+.app {
+  width: 1280px; /* largura exata do container principal */
+  margin: 0 auto; /* centralizar horizontalmente */
+  padding-top: 144px; /* distancia superior do header */
+  position: relative; /* para posicionar filhos absolutamentes se precisar */
+  font-family: 'Arial', sans-serif;
+}
